@@ -1,0 +1,17 @@
+[project]
+name = "modeling-and-simulation-of-systems"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Cpales", email = "paraloopable@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+modeling-and-simulation-of-systems = "modeling_and_simulation_of_systems:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
