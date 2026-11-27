@@ -26,21 +26,21 @@ Queue capacity: C patients
 
 Queue discipline : Non-preemptive priority (the ready process with the highest priority and lets it run until it finishes or enters a waiting state)
 
-Routing: arrival → triage → treatment or waiting → departure
+Routing: arrival -> admission (bureaucracy) → triage → treatment or waiting → departure
 
 patient(arrival time, priority class and required treatment duration(time spent in the procesing))
 
-Open Queuing Model because patients arrive from outside the system and Don't depend on the number of patients arleady Inside. when treatment is received ( process finished) they leave and dont have to come back
+Open Queuing Model because patients arrive from outside the system and Don't depend on the number of patients arleady Inside. when treatment is received ( process finished) they leave the ER and dont have to come back
 
-The queue discipline being non preemptive means that when a doctor(disk) is available, the patient with the highest priority that came first is selected to be treated. plus if a non-urgent patient is being treated and an urgent one comes, the process isn't interrupted. 
+The queue discipline being non preemptive means that when a doctor is available, the patient with the highest priority that came first is selected to be treated. plus if a non-urgent patient is being treated and an urgent one comes, the process isn't interrupted. 
 
 Main assumptions :
 
 Patient arrivals follow a Poisson process ;
 
-Patients are assigned one of three priority classes at arrival (normal);
+Patients are assigned one of three priority classes at triage (with fixed probabilities);
 
-Treatment durations are exponentially Distributed ;
+Treatment and triage durations are exponentially Distributed ;
 
 All doctors have identical treatment capabilities ;
 
